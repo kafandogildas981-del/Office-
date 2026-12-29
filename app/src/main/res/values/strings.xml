@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Objectif 20</string>
+    <string name="notification_channel_name">Rappels de révision</string>
+    <string name="notification_channel_desc">Notifications quotidiennes pour réviser vos cours de 4ème</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Objectif 20",
+  "description": "Application de révision 100% hors ligne pour la classe de 4ème au Burkina Faso : cours complets de SVT (PDF M. Nabaloum), programme officiel BF des autres matières, schémas interactifs, quiz, pièges, examens blancs et rappels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
